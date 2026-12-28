@@ -71,6 +71,14 @@ Update `team/levels.md`, following the rules in that file:
 - Add a lesson only when there is a real one from review or user feedback.
 - If the user later rejects or corrects the work, fix the count and record the lesson.
 
+## Saving to GitHub
+
+The user has approved committing and pushing this project's files to `main` after every finished task, without asking each time. This covers only this repository.
+
+- Before each push, check whether the repository is public. If it is, or you cannot tell, ask before pushing anything private: customer names or messages, personal details, account data, or real budgets and revenue.
+- Never commit keys, passwords or `.env` files.
+- Never force-push. If a push fails, tell the user.
+
 ## Reports
 
 - **Daily summary:** `reports/daily/YYYY-MM-DD.md`. Create or update it after each finished task.
